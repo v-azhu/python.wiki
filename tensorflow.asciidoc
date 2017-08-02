@@ -1,0 +1,4 @@
+installation:
+
+1. python3.x -> numpy+mkl->scipy->tensorflow
+2. get the required packages here:http://www.lfd.uci.edu/~gohlke/pythonlibs
