@@ -3,3 +3,9 @@ installation:
 1. python3.x -> numpy+mkl->scipy->tensorflow
 2. get the required packages here:http://www.lfd.uci.edu/~gohlke/pythonlibs
 3. get started here: https://github.com/dmesquita/understanding_tensorflow_nn
+
+
+
+####
+sex,age training example: 
+http://blog.csdn.net/u014365862/article/details/53869712
