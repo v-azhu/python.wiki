@@ -7,5 +7,11 @@ installation:
 
 
 ####
-sex,age training example: 
+gender,age training example: 
 http://blog.csdn.net/u014365862/article/details/53869712
+http://www.openu.ac.il/home/hassner/projects/cnn_agegender/
+https://github.com/GilLevi/AgeGenderDeepLearning
+https://cmusatyalab.github.io/openface/
+https://github.com/RiweiChen/DeepFace
+https://data.vision.ee.ethz.ch/cvl/rrothe/imdb-wiki/
+http://blog.csdn.net/qq_14845119/article/details/51913171
