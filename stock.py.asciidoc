@@ -1,0 +1,23 @@
+# -*- coding:utf-8 -*-
+
+from urllib2 import urlopen
+from struct import unpack
+class istock(object):
+    def __init__(self,):
+        self.urlbase="http://hq.sinajs.cn/list=%s"
+        self.watchlist=['sh600050','sz300494','sh600875','sz000598','sh600458','sz002433']
+    def _getStockInfo(self):
+        data = urlopen(self.urlbase%','.join(self.watchlist))
+        for l in data.readlines():
+            print l.decode('gb18030').strip()
+            #for e in l.split(','):print e.decode('gb18030')
+    def _histdataextract(self,f=None):
+        with open(f,'rb') as fh:
+            fc = fh.read()
+            while fc:
+                print unpack('IIIIIfII',fc[:32])
+                fc = fc[32:]
+if __name__ == "__main__":
+    istk = istock()
+    #istk._getStockInfo()
+    istk._histdataextract('e:/sh600050.day')
